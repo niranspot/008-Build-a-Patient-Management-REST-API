@@ -4,7 +4,7 @@ class Database {
     private $host     = "localhost";
     private $db_name  = "hospital_db_08";
     private $username = "root";
-    private $password = "";       // Change if your MySQL has a password
+    private $password = "";      
     public  $conn;
 
     public function getConnection() {

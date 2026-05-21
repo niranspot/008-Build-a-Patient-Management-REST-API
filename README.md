@@ -59,6 +59,4 @@ Patient 1: { "name": "Arun Kumar",  "age": 35, "gender": "Male",   "phone": "987
 
 ## Author
 
-Name: Niran
-Task: 008 - Patient Management REST API
-Tech: Core PHP + MySQL + Apache + Postman
+Name: Niranjan

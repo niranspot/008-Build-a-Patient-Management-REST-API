@@ -1,6 +1,6 @@
 <?php
 
-// Load middleware first (sets headers for every request)
+
 require_once __DIR__ . '/middlewares/JsonMiddleware.php';
 JsonMiddleware::handle();
 
@@ -19,7 +19,7 @@ $controller = new PatientController($db);
 // --- Read the URL ---
 // Apache rewrites /api/patients/5 → index.php?request=patients/5
 $request = isset($_GET['request']) ? trim($_GET['request'], '/') : '';
-$parts   = explode('/', $request); // ["patients"] or ["patients", "5"]
+$parts   = explode('/', $request); // ["patients", "5"]
 
 $resource = $parts[0] ?? '';       // "patients"
 $id       = $parts[1] ?? null;     // "5" or null
